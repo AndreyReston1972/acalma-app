@@ -90,6 +90,14 @@ export function Orientacao() {
           <p className="mt-2 text-[0.875rem] text-texto-2">Use as palavras que combinam com vocês.</p>
         </section>
 
+        <Link
+          to={`/cartao/${situacao.id}${caminho ? `/${caminho.id}` : ''}`}
+          className="tocavel -mx-2 mt-2 flex min-h-12 items-center gap-2 rounded-[var(--radius-controle)] px-2 font-semibold text-verde-profundo hover:bg-bege active:bg-bege-forte"
+        >
+          <span className="flex-1">Mandar esta frase para quem cuida junto</span>
+          <span className="text-texto-2"><IconeAvancar /></span>
+        </Link>
+
         {caminho?.seguir && (
           <section aria-labelledby="o-seguir" className="mt-5">
             <h2 id="o-seguir" className="rotulo">Se precisarem seguir</h2>

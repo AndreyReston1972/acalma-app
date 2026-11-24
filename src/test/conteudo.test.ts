@@ -26,13 +26,16 @@ const todosOsTextos = [
 ]
 
 describe('situações', () => {
-  it('são as seis do briefing, com ids estáveis', () => {
+  it('são as seis do briefing mais as três de 24/11, com ids estáveis e "Outra situação" por último', () => {
     expect(situacoes.map((s) => s.id)).toEqual([
       'desligar-tela',
       'ouvir-nao',
+      'birra-mercado',
       'ir-embora',
       'banho-roupa',
       'guardar-brinquedos',
+      'choro-nao-passa',
+      'depois-do-grito',
       'outra-situacao',
     ])
   })
@@ -120,6 +123,9 @@ describe('combinados', () => {
       'ir-embora': null,
       'banho-roupa': 'hora-do-banho',
       'guardar-brinquedos': null,
+      'birra-mercado': null,
+      'choro-nao-passa': null,
+      'depois-do-grito': null,
       'outra-situacao': null,
     })
   })

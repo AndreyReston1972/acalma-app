@@ -82,6 +82,19 @@ export function Inicio() {
           </span>
         </Link>
 
+        {/* 2a. Combinado da família: frases para todos que cuidam falarem igual */}
+        <Link
+          to="/familia"
+          className="tocavel mt-3 flex items-center gap-3.5 rounded-[24px] border border-linha bg-verde-claro px-5 py-4 hover:border-verde/50 active:bg-bege"
+        >
+          <Miniatura id="frase" className="border border-linha bg-creme" />
+          <span className="min-w-0 flex-1">
+            <span className="block text-[1.0625rem] font-semibold leading-tight text-verde-profundo">Combinado da família</span>
+            <span className="mt-0.5 block text-[0.875rem] text-texto-2">Mande as frases para quem cuida junto.</span>
+          </span>
+          <span className="text-texto-2"><IconeAvancar /></span>
+        </Link>
+
         {/* 2b. Guia completo em PDF (o mesmo da compra), para imprimir os combinados */}
         <a
           href={GUIA_PDF}

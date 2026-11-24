@@ -5,6 +5,8 @@ import { ProvedorAviso } from './components/Aviso'
 import { Inicio } from './pages/Inicio'
 import { Situacao } from './pages/Situacao'
 import { Orientacao } from './pages/Orientacao'
+import { Cartao } from './pages/Cartao'
+import { Familia } from './pages/Familia'
 import { Registro } from './pages/Registro'
 import { Preparar } from './pages/Preparar'
 import { EditorCombinado } from './pages/EditorCombinado'
@@ -57,6 +59,9 @@ export function Rotas() {
       <Route path="/agora" element={<Situacao />} />
       <Route path="/agora/:situacaoId" element={<Orientacao />} />
       <Route path="/agora/:situacaoId/:caminhoId" element={<Orientacao />} />
+      <Route path="/cartao/:situacaoId" element={<Cartao />} />
+      <Route path="/cartao/:situacaoId/:caminhoId" element={<Cartao />} />
+      <Route path="/familia" element={<Familia />} />
       <Route path="/registrar/:situacaoId" element={<Registro />} />
       <Route path="/preparar/novo" element={<EditorCombinado />} />
       <Route path="/preparar/modelo/:modeloId/mostrar" element={<Mostrar />} />

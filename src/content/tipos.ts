@@ -10,9 +10,12 @@ export type EstadoEditorial = 'rascunho' | 'revisado'
 export type SituacaoId =
   | 'desligar-tela'
   | 'ouvir-nao'
+  | 'birra-mercado'
   | 'ir-embora'
   | 'banho-roupa'
   | 'guardar-brinquedos'
+  | 'choro-nao-passa'
+  | 'depois-do-grito'
   | 'outra-situacao'
 
 export type AcaoId =

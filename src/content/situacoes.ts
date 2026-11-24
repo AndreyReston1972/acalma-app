@@ -76,6 +76,36 @@ export const situacoes: Situacao[] = [
     estado: 'rascunho',
   },
   {
+    id: 'birra-mercado',
+    titulo: 'Birra no mercado',
+    cena: 'nao',
+    agora: 'Pare o carrinho num canto, abaixe-se e fale baixo, só para a criança ouvir. Se o não continua valendo, diga uma vez.',
+    frase: 'Você queria muito. Hoje não. Eu fico aqui com você.',
+    depois: 'Quando o choro baixar, dê uma tarefa pequena da compra: “Você me ajuda a achar o pão?”',
+    caminhos: [
+      {
+        id: 'todo-mundo-olhando',
+        rotulo: 'Todo mundo está olhando',
+        orientacao:
+          'A atenção é para a criança, não para quem olha. Você não precisa explicar nem resolver rápido para os outros. Se for possível e seguro, vá com ela para um corredor mais vazio.',
+        frase: 'Vem comigo para cá. Eu fico do seu lado.',
+      },
+      {
+        id: 'deitou-no-chao',
+        rotulo: 'Deitou no chão',
+        orientacao:
+          'Veja se o lugar é seguro e fique ao lado, abaixado. Afaste o carrinho e o que pode cair. Espere o choro baixar antes de pedir que levante.',
+        rotuloFrase: 'Ao lado, você pode dizer',
+        frase: 'Eu espero aqui com você.',
+        seguir: 'Se precisarem sair, peça ajuda a outro adulto ou deixe a compra para depois. Ofereça colo apenas se for possível e seguro.',
+        cuidado: 'Não puxe nem levante a criança pelas mãos, punhos ou braços.',
+      },
+    ],
+    proximaVez:
+      'Antes de entrar, conte o que vão comprar e o que não: “Hoje a gente veio buscar pão e fruta. Brinquedo, hoje não.” Uma tarefa da lista dá à criança um papel na compra.',
+    estado: 'rascunho',
+  },
+  {
     id: 'ir-embora',
     titulo: 'Ir embora',
     cena: 'parque',
@@ -165,6 +195,60 @@ export const situacoes: Situacao[] = [
     ],
     proximaVez:
       'Avise um pouco antes que a brincadeira vai terminar e deixe o lugar de cada coisa fácil de ver, como uma cesta ou caixa sem tampa.',
+    estado: 'rascunho',
+  },
+  {
+    id: 'choro-nao-passa',
+    titulo: 'Choro que não passa',
+    cena: 'ajuda',
+    agora: 'Confira o básico: segurança, fome, sono, dor. Depois, fique por perto e fale pouco. Não é hora de explicar.',
+    frase: 'Está difícil agora. Eu estou aqui.',
+    depois: 'Quando o choro baixar, diga em poucas palavras o que aconteceu: “Você ficou triste porque o passeio acabou.”',
+    caminhos: [
+      {
+        id: 'ja-faz-tempo',
+        rotulo: 'Já faz muito tempo',
+        orientacao:
+          'Diminua o que está em volta: luz, som, gente. Ofereça água. Se você está no limite, troque com outro adulto, se puder. Se o choro vem com febre, dor, falta de ar ou parece diferente do habitual, procure atendimento.',
+        frase: 'Eu continuo aqui com você.',
+      },
+      {
+        id: 'nao-quer-colo',
+        rotulo: 'Não quer colo nem toque',
+        orientacao:
+          'Fique no mesmo ambiente, a um passo de distância, de onde consiga ver a criança. Ofereça colo de tempos em tempos, sem insistir.',
+        frase: 'Tudo bem. Estou aqui do lado.',
+      },
+    ],
+    proximaVez:
+      'Se esse choro longo se repete, anote a hora e o que veio antes, como sono, fome ou uma mudança na rotina. Se acontece muito ou preocupa você, converse com o pediatra.',
+    estado: 'rascunho',
+  },
+  {
+    id: 'depois-do-grito',
+    titulo: 'Depois que eu gritei',
+    cena: 'frase',
+    agora: 'Pare e baixe a voz. Se precisar de um momento, dê alguns passos para trás, de onde ainda consiga ver a criança.',
+    frase: 'Eu gritei. Não foi certo. Desculpa. A regra continua.',
+    depois: 'Quando os dois estiverem mais calmos, repita o combinado com a voz de sempre, em uma frase.',
+    caminhos: [
+      {
+        id: 'ainda-com-raiva',
+        rotulo: 'Ainda estou com muita raiva',
+        orientacao:
+          'Cuide de você primeiro, se a criança estiver segura: beba água, lave o rosto, conte até dez. Se outro adulto puder ficar com ela, peça. O pedido de desculpa pode esperar alguns minutos.',
+        frase: 'Preciso de um minuto para me acalmar. Já volto.',
+      },
+      {
+        id: 'crianca-assustada',
+        rotulo: 'A criança ficou assustada',
+        orientacao:
+          'Fique na altura dela e fale baixo. Não peça que diga que está tudo bem nem que aceite a desculpa na hora. Ofereça ficar perto e respeite se ela não quiser.',
+        frase: 'Minha voz ficou muito alta. Agora eu falo baixo.',
+      },
+    ],
+    proximaVez:
+      'Repare no que vem antes do grito: pressa, cansaço, fome, barulho. Escolha uma frase curta para usar antes de chegar ao limite, como “Vou parar um minuto.”',
     estado: 'rascunho',
   },
   {
