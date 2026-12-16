@@ -11,8 +11,8 @@
 # Produto Hotmart: 8715752 (o ID vai no segredo ACALMA_HOTMART_PRODUTO_IDS do Supabase).
 [context.production.environment]
   VITE_ACALMA_MODO = "integrado"
-  VITE_NEXO_SUPABASE_URL = "https://eizkmbqnvhxwvepiyxeg.supabase.co"
-  VITE_NEXO_SUPABASE_ANON_KEY = "sb_publishable_qzXa1flcLXma1Zfn4iAR6g_bzx9ysTA"
+  VITE_NEXO_SUPABASE_URL = "https://api.nexo-edu.com"
+  VITE_NEXO_SUPABASE_ANON_KEY = "sb_publishable_H12HIrF8ILHOz75Q8jF3Mr_rpuBG5aO"
   VITE_ACALMA_CHECKOUT_URL = "https://pay.hotmart.com/L108001786T"
   VITE_ACALMA_SUPORTE_EMAIL = "comercial@nexo-edu.com"
   VITE_NINA_URL = "https://app.nexo-edu.com"
